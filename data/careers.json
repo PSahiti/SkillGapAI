@@ -1,0 +1,6 @@
+{
+  "Java Developer": ["Java", "OOP", "Collections", "DSA", "SQL", "Git"],
+  "Full Stack Developer": ["HTML", "CSS", "JavaScript", "Java", "SQL", "Git"],
+  "Data Analyst": ["Python", "SQL", "Excel", "Statistics", "Data Visualization"],
+  "Cybersecurity Analyst": ["Networking", "Linux", "Python", "Cryptography", "Web Security"]
+}
